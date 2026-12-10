@@ -6,4 +6,4 @@ last_name = input("Enter your last name " )
 whole_name = first_name + " " + last_name 
 
 
-print(whole_name, " \n" ) 
+print("Nice to meet you ", whole_name, " \n" ) 
